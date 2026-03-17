@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+*.prof
+toto_analysis_export.xlsx
+saved_constraint_presets.json
